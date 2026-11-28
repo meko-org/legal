@@ -1,8 +1,8 @@
 # Meko Terms of Use
 
-**Last updated:** October 15, 2026
+**Last updated:** November 29, 2026
 
-These Terms of Use ("Terms") apply to your access to and use of Meko ("Meko", "the Bot", "we", "us", or "our"), a Discord bot offering utility commands, custom embed messages, greetings, moderation tools, fun commands, giveaways, and server event logging.
+These Terms of Use ("Terms") apply to your access to and use of Meko ("Meko", "the Bot", "we", "us", or "our"), a multipurpose Discord bot offering moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, utilities, fun commands, and information commands.
 
 By using Meko or inviting it to a Discord server, you agree to these Terms. If you do not agree, do not use the Bot.
 
@@ -20,13 +20,16 @@ GitHub organization: [https://github.com/meko-org](https://github.com/meko-org)
 
 Depending on availability and configuration, Meko provides:
 
-- Utility commands through prefix-based commands and slash commands.
-- Creation of custom Discord embed messages.
-- Welcome greetings for new members and greetings for server boosts, using embeds created through the Messages module.
-- Moderation features, including bans, kicks, timeouts, and message cleanup.
-- Fun and entertainment commands.
-- Giveaway functionality.
-- Logging for applications, channels, Discord AutoMod, emojis, events, invites, messages, polls, roles, stage, server, stickers, soundboard, threads, users, voice, and webhooks.
+- Slash commands, context menus, buttons, menus and forms. Meko has no prefix commands.
+- A message builder for saved messages, scheduled messages, greetings and notifications.
+- Greetings for members joining, boosting and leaving a server.
+- Moderation, including warns, mutes, kicks, bans, warn points, a mod log, member reports, channel locking, lockdowns and raid protection.
+- Join Roles and Role Pickers.
+- Logging for server events such as messages, members, channels, roles, invites, emojis, voice, threads, events, AutoMod and webhooks.
+- Social Notifications, which post new YouTube uploads in a server.
+- Giveaways.
+- Reminders, AFK statuses, bookmarks and translation.
+- Fun commands and information commands.
 
 Features may change, be limited, or become unavailable. We do not guarantee uninterrupted availability or that every feature will always work.
 
@@ -47,7 +50,7 @@ We may restrict or terminate access when we reasonably believe these Terms have 
 
 Server owners and administrators are responsible for deciding whether to add Meko, granting appropriate permissions, configuring its features, and managing who can use administrative commands.
 
-You are responsible for ensuring that moderation actions, custom messages, greetings, giveaways, and logging configurations are appropriate for your server and comply with applicable law and Discord policies.
+You are responsible for ensuring that moderation actions, custom messages, greetings, giveaways, notifications, and logging configurations are appropriate for your server and comply with applicable law and Discord policies.
 
 Grant Meko only the permissions needed for the features you intend to use. Incorrect permissions or configuration may prevent features from working or may allow actions you did not intend.
 
@@ -59,7 +62,7 @@ Meko does not guarantee that a server will be free of abuse, spam, rule violatio
 
 ## 6. Custom content
 
-You are responsible for content you create, configure, or distribute through custom embeds, greetings, and other Bot features. You must have the rights and permissions needed to use that content.
+You are responsible for content you create, configure, or distribute through saved messages, greetings, notifications, and other Bot features. You must have the rights and permissions needed to use that content.
 
 Do not use Meko to publish unlawful, infringing, deceptive, abusive, or otherwise prohibited material. You retain any rights you have in the content you submit. You allow Meko to process and display that content as necessary to provide the features you request.
 
@@ -69,7 +72,11 @@ Server administrators who run giveaways are responsible for clearly communicatin
 
 ## 8. Third-party services
 
-Meko relies on Discord and may rely on hosting and database infrastructure to operate. Third-party services are governed by their own terms and policies. Meko is not affiliated with or endorsed by Discord unless expressly stated.
+Meko relies on Discord and on hosting and database infrastructure to operate. Third-party services are governed by their own terms and policies. Meko is not affiliated with or endorsed by Discord unless expressly stated.
+
+Social Notifications uses YouTube API Services. By using Social Notifications, you agree to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms). Meko is not affiliated with or endorsed by YouTube or Google.
+
+Translation uses Google Translate, and reaction GIFs come from nekos.best. The [Privacy Policy](PRIVACY_POLICY.md) explains what is sent to each service.
 
 ## 9. Availability and changes
 
@@ -99,7 +106,7 @@ We may revise these Terms as Meko or applicable requirements change. The current
 
 ## 14. Governing law
 
-These Terms are subject to the laws of **[insert the applicable country or jurisdiction]**, without limiting any mandatory consumer protections that apply to you. Any dispute will be handled by the courts or dispute-resolution process required by applicable law.
+These Terms are subject to the laws of **India**, without limiting any mandatory consumer protections that apply to you. Any dispute will be handled by the courts or dispute-resolution process required by applicable law.
 
 ## 15. Contact
 

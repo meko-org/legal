@@ -1,8 +1,8 @@
 # Meko Privacy Policy
 
-**Last updated:** October 15, 2026
+**Last updated:** November 29, 2026
 
-This Privacy Policy explains how Meko ("Meko", "the Bot", "we", "us", or "our") may process information when you use the Meko Discord bot. Meko provides utility commands, custom embed creation, greetings for new members and server boosts, moderation tools, fun commands, giveaways, and server event logging.
+This Privacy Policy explains how Meko ("Meko", "the Bot", "we", "us", or "our") processes information when you use the Meko Discord bot. Meko is a multipurpose bot with moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, reminders and other utilities, fun commands, and information commands. Meko only uses slash commands, buttons, menus and forms. It doesn't read messages for commands.
 
 ## 1. Who operates Meko
 
@@ -12,78 +12,86 @@ General inquiries: [hello@iyadzargar.com](mailto:hello@iyadzargar.com)
 
 Project organization: [https://github.com/meko-org](https://github.com/meko-org)
 
-## 2. Information Meko may process
+## 2. Information Meko processes
 
-The information processed depends on the features a server enables and how people interact with the Bot. It may include:
+What Meko processes depends on the features a server turns on and how people use the Bot. Meko only stores what its features need to work.
 
-- **Discord identifiers:** User IDs, server IDs, channel IDs, role IDs, message IDs, and other identifiers made available through Discord.
-- **Commands and interactions:** Commands, command options, button interactions, and other inputs sent to the Bot.
-- **Server configuration:** Settings configured by server administrators, including greeting settings, logging settings, and saved embed messages.
-- **Custom embed content:** Text, titles, descriptions, fields, links, and other content administrators provide when creating embed messages.
-- **Moderation data:** Information needed to carry out or record actions such as bans, kicks, timeouts, and message cleanup.
-- **Event and logging data:** Information associated with supported events in categories such as applications, channels, Discord AutoMod, emojis, events, invites, messages, polls, roles, stage, server, stickers, soundboard, threads, users, voice, and webhooks.
-- **Giveaway and feature data:** Information needed to run giveaways and operate other enabled features.
+- **Discord identifiers:** user IDs, server IDs, channel IDs, role IDs and message IDs, as Discord provides them.
+- **Commands and interactions:** the commands you run, their options, and the buttons, menus and forms you use. Meko keeps usage statistics of which commands were run, by whom, where and when.
+- **Server settings:** what server staff configure, such as log channels, greetings, saved and scheduled messages, moderation settings, Join Roles, Role Pickers, YouTube channels to follow, and which modules are turned on.
+- **Content server staff write:** the messages they build for greetings, saved messages, scheduled messages and YouTube notifications.
+- **Moderation records:** punishments (warns, mutes, kicks and bans) with their reasons and evidence, notes moderators write about members, channel locks, and reports members send to a server's staff, including the reported message's text at the time it was reported.
+- **Copies of messages for logs:** in servers that log edited or deleted messages, Meko keeps a copy of members' messages (their text, and attached files' names and sizes) so the logs can show what a message said before it was edited or deleted. Discord doesn't provide that otherwise. Messages in channels a server ignores, and messages by bots and webhooks, aren't copied.
+- **Your own data in features you use:** reminders, AFK statuses with their reason and who mentioned you, bookmarks, giveaway entries, and whether you're waiting to accept a server's rules before getting its Join Roles.
+- **Event information for logs:** details of server events Discord sends, such as members joining and leaving, messages edited or deleted, and changes to channels, roles, invites, emojis, events and settings.
 
-Discord determines what information is made available to applications through its platform, API, and permissions. Meko does not necessarily receive or store every type of information listed above. The information processed depends on the feature, configuration, permissions, and implementation.
+Meko doesn't receive or store presence information (online status or activities).
 
 ## 3. How information is used
 
-Information may be processed to:
+Information is processed to:
 
-- Execute commands and respond to interactions.
-- Create and send custom embed messages.
-- Send configured welcome and server boost greetings.
-- Perform moderation actions requested by authorized users.
-- Operate giveaways and utility features.
-- Produce configured event logs for server staff.
-- Maintain server settings and feature configuration.
-- Troubleshoot errors, protect the Bot, prevent abuse, and maintain service reliability.
-- Respond to support and privacy requests.
-- Comply with applicable legal obligations.
+- Run commands and answer interactions.
+- Post the logs, greetings, scheduled messages and YouTube notifications a server configured.
+- Carry out and record moderation actions by authorized staff, and deliver reports to a server's staff.
+- Give roles through Join Roles and Role Pickers.
+- Run giveaways, reminders, AFK statuses, bookmarks and translations.
+- Keep server settings.
+- Prevent abuse of the Bot, such as command spam, and find and fix errors.
+- Answer support and privacy requests, and meet legal obligations.
 
-## 4. Custom embeds, greetings, and logging
+## 4. Logging and moderation
 
-The Messages module lets administrators create custom embed messages. The Greeting module can use those embeds for welcome messages and server boost greetings.
+Logs are posted to the channels a server chooses and live there. Meko doesn't keep a copy of the logs it posts. People who can see a logging or moderation channel can see what's posted there, so server staff should keep those channels private and tell their members how they're used.
 
-Meko offers configurable logging across the categories listed in Section 2. Depending on the events enabled and the information Discord makes available, logs may include event details and identifiers, and may include message-related information. Server administrators should configure logging channels carefully and inform their members about how those channels are used.
+Copies of messages kept for edited and deleted message logs are deleted when the message is deleted and logged, or 7 days after the message was sent, whichever comes first.
 
-Logs sent to a Discord channel are subject to that server's configuration and permissions. People who can access a logging channel may be able to view the information posted there.
+Moderation records belong to the server they were made in. They're kept until the server's staff delete them or the server's data is deleted.
 
-## 5. Sharing and third-party services
+## 5. Third-party services
 
-Meko relies on Discord's services and API to provide its features. Your use of Discord is also governed by Discord's own Terms of Service and Privacy Policy.
+Meko relies on Discord to provide its features. Your use of Discord is governed by Discord's own [Terms of Service](https://discord.com/terms) and [Privacy Policy](https://discord.com/privacy).
 
-Meko does not use separate third-party analytics or advertising services. The Bot relies on hosting and database infrastructure to operate and store information. Infrastructure providers may process information as necessary to provide those services.
+Meko also uses these services:
 
-Information may be disclosed when necessary to protect users or the service, respond to valid legal requests, or address security incidents.
+- **YouTube API Services:** the Social Notifications module uses YouTube API Services to find the YouTube channels a server follows and to post their new uploads. Meko sends YouTube the channel names or IDs people enter and video IDs, and no information about you or your server. By using Social Notifications you agree to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms), and Google's handling of data is described in the [Google Privacy Policy](https://policies.google.com/privacy). Information Meko stores about YouTube videos is deleted after 30 days.
+- **Google Translate:** text you choose to translate is sent to Google Translate, with the language to translate it to, and nothing identifying you or your server. Google may keep and use that text according to its own practices, so don't translate anything private.
+- **Sentry:** when an unexpected error happens, a report of the error is sent to Sentry (stored in its EU data region) so it can be fixed. Reports include technical details and the command or feature involved, and may include the server's ID. Meko removes Discord IDs and quoted values from error messages before sending them, and doesn't attach your user ID or name. Sentry keeps reports for up to 90 days.
+- **nekos.best:** the `/react` command fetches a random GIF from nekos.best for the chosen reaction. Only the reaction's name is sent, with no information about you or your server.
+- **Hosting and backups:** Meko runs on a rented server, and encrypted backups of its database may be stored with a cloud storage provider. These providers only store or process information as needed to run the Bot.
+
+Meko doesn't use analytics or advertising services and doesn't sell information.
+
+Information may also be disclosed when necessary to protect users or the service, respond to valid legal requests, or address security incidents.
 
 ## 6. Storage and retention
 
-Meko stores information as necessary to provide its features and maintain server configuration. This may include greeting settings, custom embed messages, logging configuration, and other feature-related data.
+How long information is kept depends on what it is:
 
-Different types of information may have different retention periods:
+- **Server data:** a server's settings, messages, moderation records and other data are deleted 30 days after Meko leaves the server, or earlier when server staff delete them.
+- **Copies of messages for logs:** at most 7 days, as described in Section 4.
+- **Giveaways:** deleted 30 days after the giveaway ends, with its entries.
+- **Reminders, AFK statuses and bookmarks:** until they're delivered, ended or deleted, or until you delete your data.
+- **YouTube information:** information about videos is deleted after 30 days, and about a YouTube channel when no server follows it anymore.
+- **Usage statistics:** kept as Meko's own statistics, also after a server's data is deleted. Your user ID is removed from them when you delete your data.
+- **Abuse prevention:** blocks against people or servers abusing the Bot are kept until they expire or are lifted. Short-lived counters that limit how often commands can be used delete themselves within a day.
+- **Backups:** deleted information can remain in database backups for up to about 10 weeks, until those backups are replaced. Backups are only used to restore the Bot after a loss and to check that restoring works.
 
-- **Data with an expiry period:** Information that has a defined expiry period is deleted according to that expiry where automatic deletion is implemented.
-- **Persistent configuration:** Server settings, custom embed messages, and other persistent configuration may remain stored until an administrator deletes them, the relevant feature provides for their removal, or a verified deletion request is processed.
-- **Other records:** Information used for moderation, logging, giveaways, or other features may be retained according to the relevant feature's behavior and any applicable expiry settings.
+Logs and other messages Meko posted in Discord stay there until someone with the right permissions deletes them. Removing Meko from a server doesn't delete them.
 
-Meko does not apply a single fixed retention period to all stored information. Retention depends on the type of information, the feature involved, and its configured expiry, if any.
+## 7. Your choices and data deletion
 
-Logs already posted in Discord channels may remain available until separately deleted from Discord by someone with the appropriate permissions. Removing Meko from a server does not necessarily remove messages or logs that were previously posted in that server.
+You can see what Meko stores about you with the `/privacy info` command, and delete it in every server with `/privacy delete`. Both work in direct messages too, even if you no longer share a server with Meko.
 
-## 7. Data access and deletion requests
+`/privacy delete` deletes your reminders, AFK statuses, bookmarks, giveaway entries (except giveaways you won, which stay as the server's record until the giveaway is deleted), copies of your messages kept for logs, your pending Join Roles, your part in reports you sent, and removes your user ID from usage statistics. Some information is kept because it belongs to a server or prevents abuse: moderation records about you or made by you, notes, server settings that name you, giveaways you hosted, and blocks against abuse. `/privacy info` lists both.
 
-Users may request access to or deletion of information associated with Meko through the [Meko Support Server](https://discord.gg/3sMGcPZBqB).
+You can also ask for access to or deletion of your information through the [Meko Support Server](https://discord.gg/3sMGcPZBqB) or by email. Please give enough information to identify the relevant account or server, and never share passwords or tokens. We aim to answer verified requests within **30 days**.
 
-Please provide enough information to identify the relevant account, server, or feature. Do not share passwords, authentication tokens, or other sensitive credentials.
-
-We aim to review and respond to verified requests, and complete eligible deletion requests, within **30 days** of receiving the information needed to process them. If a request requires additional time, we will communicate the delay where appropriate.
-
-Some information may need to be retained for security, legal compliance, or dispute resolution. Deleting information stored by Meko does not necessarily remove messages or logs already posted in Discord. Those may need to be deleted separately by someone with the appropriate permissions.
+Deleting information Meko stores doesn't remove messages or logs already posted in Discord. Those can be deleted by someone with the appropriate permissions in that server.
 
 ## 8. Security
 
-Reasonable measures are used to help protect information against unauthorized access, alteration, disclosure, or loss. No service or method of electronic storage can be guaranteed to be completely secure.
+Reasonable measures protect information against unauthorized access, alteration, disclosure or loss, such as access controls and encrypted off-site backups. No service or method of electronic storage can be guaranteed to be completely secure.
 
 ## 9. Children's privacy
 
@@ -91,7 +99,7 @@ Meko must be used in accordance with Discord's eligibility requirements and appl
 
 ## 10. Changes to this policy
 
-This Privacy Policy may be updated as Meko's features or data practices change. The current version will be published in the [Meko legal repository](https://github.com/meko-org/legal). The date at the top of this document will be updated when changes are made.
+This Privacy Policy may be updated as Meko's features or data practices change. The current version is published in the [Meko legal repository](https://github.com/meko-org/legal), and the date at the top changes with each update.
 
 ## 11. Contact
 

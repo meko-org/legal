@@ -1,6 +1,6 @@
 # Meko Legal
 
-This repository contains the official legal documents for **Meko**, a multi-purpose Discord bot that provides utility commands, custom messages, greetings, moderation, giveaways, fun commands, and server activity logging.
+This repository contains the official legal documents for **Meko**, a multipurpose Discord bot with moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, utilities, and fun commands.
 
 ## Documents
 
