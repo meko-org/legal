@@ -36,6 +36,7 @@ Information is processed to:
 - Carry out and record moderation actions by authorized staff, and deliver reports to a server's staff.
 - Give roles through Join Roles and Role Pickers.
 - Run giveaways, reminders, AFK statuses, bookmarks and translations.
+- Show command statistics with `/stats`. A server's leaderboard names its members, and the global leaderboard shows the top 10 users from every server by their Discord display name and number of commands, which anyone using Meko can see.
 - Keep server settings.
 - Prevent abuse of the Bot, such as command spam, and find and fix errors.
 - Answer support and privacy requests, and meet legal obligations.
