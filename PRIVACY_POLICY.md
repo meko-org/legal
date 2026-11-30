@@ -1,8 +1,8 @@
 # Meko Privacy Policy
 
-**Last updated:** November 29, 2026
+**Last updated:** December 1, 2026
 
-This Privacy Policy explains how Meko ("Meko", "the Bot", "we", "us", or "our") processes information when you use the Meko Discord bot. Meko is a multipurpose bot with moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, reminders and other utilities, fun commands, and information commands. Meko only uses slash commands, buttons, menus and forms. It doesn't read messages for commands.
+This Privacy Policy explains how Meko ("Meko", "the Bot", "we", "us", or "our") processes information when you use the Meko Discord bot. Meko is a multipurpose bot with moderation, auto moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, reminders and other utilities, fun commands, and information commands. Meko only uses slash commands, buttons, menus and forms. It doesn't read messages for commands. In servers that turn on Auto Moderation, it checks new messages against the rules that server set.
 
 ## 1. Who operates Meko
 
@@ -21,7 +21,8 @@ What Meko processes depends on the features a server turns on and how people use
 - **Server settings:** what server staff configure, such as log channels, greetings, saved and scheduled messages, moderation settings, Join Roles, Role Pickers, YouTube channels to follow, and which modules are turned on.
 - **Content server staff write:** the messages they build for greetings, saved messages, scheduled messages and YouTube notifications.
 - **Moderation records:** punishments (warns, mutes, kicks and bans) with their reasons and evidence, notes moderators write about members, channel locks, and reports members send to a server's staff, including the reported message's text at the time it was reported.
-- **Copies of messages for logs:** in servers that log edited or deleted messages, Meko keeps a copy of members' messages (their text, and attached files' names and sizes) so the logs can show what a message said before it was edited or deleted. Discord doesn't provide that otherwise. Messages in channels a server ignores, and messages by bots and webhooks, aren't copied.
+- **Copies of messages for logs:** in servers that log edited or deleted messages, Meko keeps a copy of members' messages (their text, and attached files' names and sizes) so the logs can show what a message said before it was edited or deleted. Discord doesn't provide that otherwise. Messages in channels a server ignores, messages by bots and webhooks, and messages by people who asked Meko not to keep copies of their messages aren't copied.
+- **Auto Moderation:** in servers that turn it on, Meko checks each new message against the server's rules (such as spam, repeated messages, word lists, links and invites) and the accounts of members joining against its Join Guard filters, and keeps short-lived counters in memory to do so. When a rule opens a moderation case, the case keeps the text of the message that broke it, so moderators can see what was said.
 - **Your own data in features you use:** reminders, AFK statuses with their reason and who mentioned you, bookmarks, giveaway entries, and whether you're waiting to accept a server's rules before getting its Join Roles.
 - **Event information for logs:** details of server events Discord sends, such as members joining and leaving, messages edited or deleted, and changes to channels, roles, invites, emojis, events and settings.
 
@@ -34,6 +35,7 @@ Information is processed to:
 - Run commands and answer interactions.
 - Post the logs, greetings, scheduled messages and YouTube notifications a server configured.
 - Carry out and record moderation actions by authorized staff, and deliver reports to a server's staff.
+- Apply the Auto Moderation rules and Join Guard filters a server set, such as deleting messages that break them, reporting them to staff or opening moderation cases.
 - Give roles through Join Roles and Role Pickers.
 - Run giveaways, reminders, AFK statuses, bookmarks and translations.
 - Show command statistics with `/stats`. A server's leaderboard names its members, and the global leaderboard shows the top 10 users from every server by their Discord display name and number of commands, which anyone using Meko can see.
@@ -46,6 +48,10 @@ Information is processed to:
 Logs are posted to the channels a server chooses and live there. Meko doesn't keep a copy of the logs it posts. People who can see a logging or moderation channel can see what's posted there, so server staff should keep those channels private and tell their members how they're used.
 
 Copies of messages kept for edited and deleted message logs are deleted when the message is deleted and logged, or 7 days after the message was sent, whichever comes first.
+
+You can stop Meko keeping copies of your messages, in every server, with the Stop Keeping My Messages button on `/privacy info`. Meko then deletes the copies it kept, copies none of your messages from then on, and keeps no message text on moderation cases Auto Moderation opens about you, so logs of edited and deleted messages can't show what your messages said before. Meko keeps your user ID and when you asked, so it can respect your choice, until you turn copies back on with Keep My Messages Again.
+
+The message text kept on a case Auto Moderation opens is deleted 30 days after the case. The case itself stays as part of the server's moderation history.
 
 Moderation records belong to the server they were made in. They're kept until the server's staff delete them or the server's data is deleted.
 
@@ -71,6 +77,8 @@ How long information is kept depends on what it is:
 
 - **Server data:** a server's settings, messages, moderation records and other data are deleted 30 days after Meko leaves the server, or earlier when server staff delete them.
 - **Copies of messages for logs:** at most 7 days, as described in Section 4.
+- **Message text on Auto Moderation cases:** at most 30 days, as described in Section 4.
+- **Your choice not to have your messages copied:** until you turn copies back on. Deleting your data with `/privacy delete` keeps it, so your messages aren't copied again.
 - **Giveaways:** deleted 30 days after the giveaway ends, with its entries.
 - **Reminders, AFK statuses and bookmarks:** until they're delivered, ended or deleted, or until you delete your data.
 - **YouTube information:** information about videos is deleted after 30 days, and about a YouTube channel when no server follows it anymore.
@@ -82,9 +90,9 @@ Logs and other messages Meko posted in Discord stay there until someone with the
 
 ## 7. Your choices and data deletion
 
-You can see what Meko stores about you with the `/privacy info` command, and delete it in every server with `/privacy delete`. Both work in direct messages too, even if you no longer share a server with Meko.
+You can see what Meko stores about you with the `/privacy info` command, and delete it in every server with `/privacy delete`. `/privacy info` also lets you stop Meko keeping copies of your messages in every server, as described in Section 4. Both work in direct messages too, even if you no longer share a server with Meko.
 
-`/privacy delete` deletes your reminders, AFK statuses, bookmarks, giveaway entries (except giveaways you won, which stay as the server's record until the giveaway is deleted), copies of your messages kept for logs, your pending Join Roles, your part in reports you sent, and removes your user ID from usage statistics. Some information is kept because it belongs to a server or prevents abuse: moderation records about you or made by you, notes, server settings that name you, giveaways you hosted, and blocks against abuse. `/privacy info` lists both.
+`/privacy delete` deletes your reminders, AFK statuses, bookmarks, giveaway entries (except giveaways you won, which stay as the server's record until the giveaway is deleted), copies of your messages kept for logs, your pending Join Roles, your part in reports you sent, and removes your user ID from usage statistics. Some information is kept because it belongs to a server or prevents abuse: moderation records about you or made by you, notes, server settings that name you, giveaways you hosted, blocks against abuse, and your choice not to have your messages copied. `/privacy info` lists both.
 
 You can also ask for access to or deletion of your information through the [Meko Support Server](https://discord.gg/3sMGcPZBqB) or by email. Please give enough information to identify the relevant account or server, and never share passwords or tokens. We aim to answer verified requests within **30 days**.
 
