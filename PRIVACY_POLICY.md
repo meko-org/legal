@@ -2,7 +2,7 @@
 
 **Last updated:** December 1, 2026
 
-This Privacy Policy explains how Meko ("Meko", "the Bot", "we", "us", or "our") processes information when you use the Meko Discord bot. Meko is a multipurpose bot with moderation, auto moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, reminders and other utilities, fun commands, and information commands. Meko only uses slash commands, buttons, menus and forms. It doesn't read messages for commands. In servers that turn on Auto Moderation, it checks new messages against the rules that server set.
+This Privacy Policy explains how Meko ("Meko", "the Bot", "we", "us", or "our") processes information when you use the Meko Discord bot. Meko is a multipurpose bot with moderation, auto moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, reminders and other utilities, fun commands, and information commands. Meko only uses slash commands, buttons, menus and forms. It doesn't read messages for commands. In servers that turn on Auto Moderation, it checks new messages against the rules that server set, and in servers with auto responders, against the triggers that server wrote.
 
 ## 1. Who operates Meko
 
@@ -18,11 +18,12 @@ What Meko processes depends on the features a server turns on and how people use
 
 - **Discord identifiers:** user IDs, server IDs, channel IDs, role IDs and message IDs, as Discord provides them.
 - **Commands and interactions:** the commands you run, their options, and the buttons, menus and forms you use. Meko keeps usage statistics of which commands were run, by whom, where and when.
-- **Server settings:** what server staff configure, such as log channels, greetings, saved and scheduled messages, moderation settings, Join Roles, Role Pickers, YouTube channels to follow, and which modules are turned on.
-- **Content server staff write:** the messages they build for greetings, saved messages, scheduled messages and YouTube notifications.
+- **Server settings:** what server staff configure, such as log channels, greetings, saved and scheduled messages, what a saved message's buttons and menus do, sticky messages, auto responders, moderation settings, Join Roles, Role Pickers, YouTube channels to follow, and which modules are turned on.
+- **Content server staff write:** the messages they build for greetings, saved messages, scheduled messages and YouTube notifications, their own versions of messages Meko sends (such as giveaways, moderation DMs, logs and error replies), the name and avatar link a saved message is sent with, and auto responders' trigger words.
 - **Moderation records:** punishments (warns, mutes, kicks and bans) with their reasons and evidence, notes moderators write about members, channel locks, and reports members send to a server's staff, including the reported message's text at the time it was reported.
 - **Copies of messages for logs:** in servers that log edited or deleted messages, Meko keeps a copy of members' messages (their text, and attached files' names and sizes) so the logs can show what a message said before it was edited or deleted. Discord doesn't provide that otherwise. Messages in channels a server ignores, messages by bots and webhooks, and messages by people who asked Meko not to keep copies of their messages aren't copied.
 - **Auto Moderation:** in servers that turn it on, Meko checks each new message against the server's rules (such as spam, repeated messages, word lists, links and invites) and the accounts of members joining against its Join Guard filters, and keeps short-lived counters in memory to do so. When a rule opens a moderation case, the case keeps the text of the message that broke it, so moderators can see what was said.
+- **Auto responders:** in servers that set them up, Meko checks the text of each new message against the server's triggers as it arrives, and stores none of it. Messages by bots and webhooks aren't checked.
 - **Your own data in features you use:** reminders, AFK statuses with their reason and who mentioned you, bookmarks, giveaway entries, and whether you're waiting to accept a server's rules before getting its Join Roles.
 - **Event information for logs:** details of server events Discord sends, such as members joining and leaving, messages edited or deleted, and changes to channels, roles, invites, emojis, events and settings.
 
@@ -37,6 +38,7 @@ Information is processed to:
 - Carry out and record moderation actions by authorized staff, and deliver reports to a server's staff.
 - Apply the Auto Moderation rules and Join Guard filters a server set, such as deleting messages that break them, reporting them to staff or opening moderation cases.
 - Give roles through Join Roles and Role Pickers.
+- Carry out what a server set its message buttons and menus to do when you use them, such as replying to you privately, sending a message, giving or removing roles, or moving you in voice, and send a server's sticky messages and auto responses.
 - Run giveaways, reminders, AFK statuses, bookmarks and translations.
 - Show command statistics with `/stats`. A server's leaderboard names its members, and the global leaderboard shows the top 10 users from every server by their Discord display name and number of commands, which anyone using Meko can see.
 - Keep server settings.
@@ -100,7 +102,7 @@ Deleting information Meko stores doesn't remove messages or logs already posted 
 
 ## 8. Security
 
-Reasonable measures protect information against unauthorized access, alteration, disclosure or loss, such as access controls and encrypted off-site backups. No service or method of electronic storage can be guaranteed to be completely secure.
+Reasonable measures protect information against unauthorized access, alteration, disclosure or loss, such as access controls, an encrypted disk for the database and its backups on Meko's server, and encrypted off-site backups. No service or method of electronic storage can be guaranteed to be completely secure.
 
 ## 9. Children's privacy
 

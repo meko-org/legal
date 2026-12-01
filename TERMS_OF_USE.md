@@ -1,8 +1,8 @@
 # Meko Terms of Use
 
-**Last updated:** November 29, 2026
+**Last updated:** December 1, 2026
 
-These Terms of Use ("Terms") apply to your access to and use of Meko ("Meko", "the Bot", "we", "us", or "our"), a multipurpose Discord bot offering moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, utilities, fun commands, and information commands.
+These Terms of Use ("Terms") apply to your access to and use of Meko ("Meko", "the Bot", "we", "us", or "our"), a multipurpose Discord bot offering moderation, auto moderation, server logging, greetings, saved and scheduled messages, role tools, giveaways, YouTube notifications, utilities, fun commands, and information commands.
 
 By using Meko or inviting it to a Discord server, you agree to these Terms. If you do not agree, do not use the Bot.
 
@@ -21,9 +21,11 @@ GitHub organization: [https://github.com/meko-org](https://github.com/meko-org)
 Depending on availability and configuration, Meko provides:
 
 - Slash commands, context menus, buttons, menus and forms. Meko has no prefix commands.
-- A message builder for saved messages, scheduled messages, greetings and notifications.
+- A message builder for saved messages, scheduled messages, greetings and notifications, with buttons and menus that run actions a server sets up, sticky messages, auto responders, and sending messages under a custom name and avatar.
+- Customizing the messages Meko itself sends in a server.
 - Greetings for members joining, boosting and leaving a server.
-- Moderation, including warns, mutes, kicks, bans, warn points, a mod log, member reports, channel locking, lockdowns and raid protection.
+- Moderation, including warns, mutes, kicks, bans, warn points, a mod log, member reports, channel locking and lockdowns.
+- Auto Moderation, including message filters, Join Guard and raid protection.
 - Join Roles and Role Pickers.
 - Logging for server events such as messages, members, channels, roles, invites, emojis, voice, threads, events, AutoMod and webhooks.
 - Social Notifications, which post new YouTube uploads in a server.
@@ -50,7 +52,7 @@ We may restrict or terminate access when we reasonably believe these Terms have 
 
 Server owners and administrators are responsible for deciding whether to add Meko, granting appropriate permissions, configuring its features, and managing who can use administrative commands.
 
-You are responsible for ensuring that moderation actions, custom messages, greetings, giveaways, notifications, and logging configurations are appropriate for your server and comply with applicable law and Discord policies.
+You are responsible for ensuring that moderation actions, auto moderation rules, custom messages, actions, auto responders, greetings, giveaways, notifications, and logging configurations are appropriate for your server and comply with applicable law and Discord policies.
 
 Grant Meko only the permissions needed for the features you intend to use. Incorrect permissions or configuration may prevent features from working or may allow actions you did not intend.
 
@@ -62,7 +64,9 @@ Meko does not guarantee that a server will be free of abuse, spam, rule violatio
 
 ## 6. Custom content
 
-You are responsible for content you create, configure, or distribute through saved messages, greetings, notifications, and other Bot features. You must have the rights and permissions needed to use that content.
+You are responsible for content you create, configure, or distribute through saved messages, greetings, notifications, auto responders, your versions of Meko's messages, and other Bot features. You must have the rights and permissions needed to use that content.
+
+Names and avatars you send messages under must not impersonate other people, bots, Discord, or Meko, or mislead members about who sent a message.
 
 Do not use Meko to publish unlawful, infringing, deceptive, abusive, or otherwise prohibited material. You retain any rights you have in the content you submit. You allow Meko to process and display that content as necessary to provide the features you request.
 
