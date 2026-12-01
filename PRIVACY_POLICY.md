@@ -56,7 +56,7 @@ Copies of messages kept for edited and deleted message logs are deleted when the
 
 You can stop Meko keeping copies of your messages, in every server, with the Stop Keeping My Messages button on `/privacy info`. Meko then deletes the copies it kept, copies none of your messages from then on, and keeps no message text on moderation cases Auto Moderation opens about you, so logs of edited and deleted messages can't show what your messages said before. Meko keeps your user ID and when you asked, so it can respect your choice, until you turn copies back on with Keep My Messages Again.
 
-Message archives are deleted 90 days after they're made, and server staff can delete them earlier. Opting out of message copies, or deleting your data, also removes your messages' text from archives already made.
+Message archives are deleted 2 years after they're made, and server staff can delete them earlier. Opting out of message copies, or deleting your data, also removes your messages' text from archives already made.
 
 Appeals are deleted 90 days after a moderator decides them, or after they were sent when nobody decides them.
 
@@ -88,7 +88,7 @@ How long information is kept depends on what it is:
 - **Server data:** a server's settings, messages, moderation records and other data are deleted 30 days after Meko leaves the server, or earlier when server staff delete them.
 - **Copies of messages for logs:** at most 7 days, as described in Section 4.
 - **Message text on Auto Moderation cases:** at most 30 days, as described in Section 4.
-- **Message archives:** at most 90 days, as described in Section 4.
+- **Message archives:** at most 2 years, as described in Section 4.
 - **Appeals:** 90 days after they're decided, as described in Section 4.
 - **Copies of a module's settings for restoring:** at most 7 days.
 - **Your choice not to have your messages copied:** until you turn copies back on. Deleting your data with `/privacy delete` keeps it, so your messages aren't copied again.
